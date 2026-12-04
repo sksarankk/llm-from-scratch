@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Data, weights and run outputs (too big for git)
+data/
+checkpoints/
+runs/
+*.pt
+*.pth
+*.safetensors
+*.bin
+
+.DS_Store
